@@ -1,0 +1,1 @@
+{"description":"TinyTools API — small real utility endpoints paid per call over x402 (USDC on Base). Built for the vAPI Network 'List your API' quest.","engines":{"node":">=18"},"name":"tinytools-api","private":true,"type":"module","version":"1.0.0"}

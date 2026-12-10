@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TinyTools API</title>
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:3rem auto;padding:0 1rem;line-height:1.6;color:#111}code{background:#f0f0f0;padding:.1em .3em;border-radius:4px}h1{font-size:1.6rem}</style>
+</head>
+<body>
+<h1>TinyTools API</h1>
+<p>Small real utility endpoints, paid per call over <strong>x402</strong> (USDC on Base mainnet, <strong>$0.01 per call</strong>). No API key — payment is the authentication.</p>
+<ul>
+  <li><code>GET /api/time</code> — current UTC time</li>
+  <li><code>GET /api/quote</code> — random programming quote</li>
+  <li><code>GET /api/hash?text=hello</code> — SHA-256 of your text</li>
+  <li><code>GET /api/health</code> — free liveness probe</li>
+</ul>
+<p>Call a paid endpoint without payment and you get HTTP <code>402</code> with the payment terms. Sign an EIP-3009 USDC authorization and retry with the <code>X-PAYMENT</code> header.</p>
+<p><a href="/openapi.json">OpenAPI document</a></p>
+</body>
+</html>
